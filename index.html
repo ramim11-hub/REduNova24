@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b49">
+  <title>REduNova24 — Your Digital Learning Library</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="REduNova24 home">
+      <img src="logo.png" alt="REduNova24 — Learn Today, Lead Tomorrow">
+    </a>
+    <nav><a href="#library">Library</a><a href="#about">About</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">YOUR DIGITAL LEARNING LIBRARY</p>
+      <h1>Learn Today. <span>Lead Tomorrow.</span></h1>
+      <p class="hero-copy">A simple place to explore and organize your study resources.</p>
+      <a class="primary-btn" href="#library">Explore Library</a>
+    </section>
+
+    <section class="stats" aria-label="Library overview">
+      <div><strong id="fileCount">0</strong><span>Files</span></div>
+      <div><strong>3</strong><span>Main sections</span></div>
+      <div><strong>24/7</strong><span>Learn anytime</span></div>
+    </section>
+
+    <section id="library" class="library-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">START LEARNING</p><h2>Explore Your Library</h2></div>
+      </div>
+      <label class="search-wrap">
+        <span>⌕</span>
+        <input id="searchInput" type="search" placeholder="Search School, Admission, University..." aria-label="Search library">
+      </label>
+      <div class="cards" id="sectionCards">
+        <article class="library-card" data-search="school play class nctb books question paper suggestion">
+          <div class="card-icon">📚</div><h3>School</h3>
+          <p>Play to Class 12 · Books · Questions · Suggestions</p>
+          <span class="card-link">Explore section ↗</span>
+        </article>
+        <article class="library-card" data-search="admission university medical engineering gst questions solutions">
+          <div class="card-icon">🎓</div><h3>Admission</h3>
+          <p>University · Medical · Engineering · GST</p>
+          <span class="card-link">Explore section ↗</span>
+        </article>
+        <article class="library-card" data-search="university cse eee bba english semester subject notes slides">
+          <div class="card-icon">🏛️</div><h3>University</h3>
+          <p>CSE · EEE · BBA · English · Notes and resources</p>
+          <span class="card-link">Explore section ↗</span>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No matching section found.</p>
+    </section>
+
+    <section id="about" class="about">
+      <h2>One library. Many learning possibilities.</h2>
+      <p>REduNova24 is being built to keep study materials organized and easy to find.</p>
+    </section>
+  </main>
+
+  <footer><span>© 2026 REduNova24</span><span>Learn Today, Lead Tomorrow.</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
